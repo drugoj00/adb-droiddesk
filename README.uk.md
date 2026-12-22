@@ -16,9 +16,13 @@ Android і Android TV з комп’ютера: встановлення буд�
 
 ## Завантажити
 
-**Версія 5.0.** [ADBDroidDesk-5.0.exe](https://github.com/drugoj00/adb-droiddesk/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/adb-droiddesk/releases)
+**Версія 6.0.** [ADBDroidDesk-6.0.exe](https://github.com/drugoj00/adb-droiddesk/releases/latest) (Assets) · [Releases](https://github.com/drugoj00/adb-droiddesk/releases)
 
-SHA-256: `f2ab79d90a062d70c88f4595c7c4347fd44683f1f876d62a0cdfae9e8080ff1e`
+SHA-256: `7f7c642e608a27bc7e90c80b6bc40525340720c61d627d8097b8367a6c09c8ee`
+
+## Що нового в 6.0
+
+- Власна мова: переклад інтерфейсу будь-якою мовою, зокрема автоматичний.
 
 ## Що нового в 5.0
 
